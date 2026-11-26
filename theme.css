@@ -736,15 +736,7 @@ body {
 .cm-s-obsidian span.cm-link,
 .cm-s-obsidian span.cm-url {
   text-underline-offset: 0.2em;
-  text-decoration-color: color-mix(in srgb, currentColor 42%, transparent);
-  transition: color 120ms ease, text-decoration-color 120ms ease;
-}
-
-.markdown-rendered a:hover,
-.cm-s-obsidian span.cm-hmd-internal-link:hover,
-.cm-s-obsidian span.cm-link:hover,
-.cm-s-obsidian span.cm-url:hover {
-  text-decoration-color: currentColor;
+  transition: color 120ms ease;
 }
 
 /* ----------------------------------------------------------------------------
@@ -897,7 +889,7 @@ body {
 /* ----------------------------------------------------------------------------
  * 8. MathJax / LaTeX & Footnotes
  * -------------------------------------------------------------------------- */
-mjx-container[display="true"] {
+.math-block {
   padding: 0.75em 1em;
   margin: 1em 0;
   border-radius: var(--radius-m);
