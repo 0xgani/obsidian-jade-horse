@@ -150,7 +150,7 @@ body {
   --jh-fg-normal: #dfede5;         /* foreground */
   --jh-fg-light: #bed6c9;          /* light_foreground */
   --jh-fg-muted: #91ad9f;          /* dark_foreground */
-  --jh-fg-faint: #64887b;          /* muted */
+  --jh-fg-faint: #729689;          /* muted (AA contrast on primary & sidebar) */
 
   --jh-red: #d88d91;
   --jh-bright-red: #e6a6aa;
@@ -192,7 +192,7 @@ body {
   --color-base-30: #203b31;
   --color-base-35: #2b5147;
   --color-base-40: #386254;
-  --color-base-50: #64887b;
+  --color-base-50: #729689;
   --color-base-60: #7e9c8f;
   --color-base-70: #91ad9f;
   --color-base-100: #dfede5;
@@ -238,7 +238,7 @@ body {
   --background-modifier-form-field: var(--jh-bg-abyss);
   --background-modifier-form-field-hover: var(--jh-bg-sidebar);
   --background-modifier-cover: rgba(6, 15, 12, 0.72);
-  --background-modifier-message: #1c352c;
+  --background-modifier-message: var(--jh-bg-surface);
   --background-modifier-box-shadow: rgba(4, 12, 9, 0.55);
   --background-modifier-error: var(--jh-red);
   --background-modifier-error-hover: var(--jh-bright-red);
@@ -294,7 +294,7 @@ body {
   --link-external-color: var(--jh-blue);
   --link-external-color-hover: var(--jh-bright-blue);
   --link-unresolved-color: var(--color-accent);
-  --link-unresolved-opacity: 0.62;
+  --link-unresolved-opacity: 0.72;
   --link-unresolved-decoration-style: dotted;
   --link-unresolved-decoration-color: rgba(139, 203, 177, 0.45);
 
@@ -341,9 +341,10 @@ body {
 
   /* Tables & Bases */
   --table-background: transparent;
+  --table-column-alt-background: transparent;
   --table-border-color: var(--jh-border-default);
   --table-header-background: var(--jh-bg-sidebar);
-  --table-header-background-hover: var(--jh-bg-elevated);
+  --table-header-background-hover: var(--table-header-background);
   --table-header-border-color: var(--jh-border-hover);
   --table-header-color: var(--jh-bright-green);
   --table-row-alt-background: rgba(15, 30, 25, 0.42);
@@ -478,7 +479,7 @@ body {
   --jh-fg-normal: #162922;
   --jh-fg-light: #2b453b;
   --jh-fg-muted: #426256;
-  --jh-fg-faint: #5e7d71;
+  --jh-fg-faint: #506e62;
 
   --jh-red: #a33c44;
   --jh-bright-red: #8c2e36;
@@ -518,7 +519,7 @@ body {
   --color-base-30: #cde0d6;
   --color-base-35: #bad2c6;
   --color-base-40: #9dbcb0;
-  --color-base-50: #5e7d71;
+  --color-base-50: #506e62;
   --color-base-60: #4d6e61;
   --color-base-70: #426256;
   --color-base-100: #162922;
@@ -554,8 +555,13 @@ body {
   --background-modifier-form-field: #fbfdfc;
   --background-modifier-form-field-hover: #ffffff;
   --background-modifier-cover: rgba(16, 36, 29, 0.35);
-  --background-modifier-message: #1c352c;
+  --background-modifier-message: #162922;
   --background-modifier-box-shadow: rgba(16, 36, 29, 0.12);
+  --background-modifier-error: var(--jh-red);
+  --background-modifier-error-hover: var(--jh-bright-red);
+  --background-modifier-warning: var(--jh-orange);
+  --background-modifier-warning-hover: var(--jh-yellow);
+  --background-modifier-success: var(--jh-green);
 
   --interactive-normal: var(--jh-bg-surface);
   --interactive-hover: var(--jh-bg-hover);
@@ -599,9 +605,10 @@ body {
   --link-color-hover: var(--color-accent-1);
   --link-external-color: var(--jh-blue);
   --link-external-color-hover: var(--jh-bright-blue);
-  --link-unresolved-color: var(--color-accent);
-  --link-unresolved-opacity: 0.6;
+  --link-unresolved-color: var(--jh-bright-green);
+  --link-unresolved-opacity: 0.8;
   --link-unresolved-decoration-style: dotted;
+  --link-unresolved-decoration-color: rgba(29, 115, 87, 0.45);
 
   --code-background: var(--jh-bg-elevated);
   --code-border-color: var(--jh-border-default);
@@ -625,36 +632,74 @@ body {
   --tag-border-color-hover: rgba(25, 111, 108, 0.42);
 
   --checkbox-marker-color: #f3f8f5;
+  --checkbox-color: var(--interactive-accent);
+  --checkbox-color-hover: var(--interactive-accent-hover);
   --checkbox-border-color: var(--jh-fg-faint);
   --checkbox-border-color-hover: var(--color-accent);
   --checklist-done-color: var(--jh-fg-muted);
+  --toggle-thumb-color: #fbfdfc;
+  --slider-thumb-background: #fbfdfc;
+  --slider-thumb-background-hover: var(--jh-bg-primary);
 
+  --list-marker-color: var(--jh-fg-faint);
+  --list-marker-color-hover: var(--color-accent);
+  --list-marker-color-collapsed: var(--color-accent);
+  --indentation-guide-color: rgba(29, 115, 87, 0.14);
+  --indentation-guide-color-active: rgba(29, 115, 87, 0.36);
+
+  --table-background: transparent;
+  --table-column-alt-background: transparent;
   --table-border-color: var(--jh-border-default);
   --table-header-background: var(--jh-bg-sidebar);
+  --table-header-background-hover: var(--table-header-background);
   --table-header-border-color: var(--jh-border-hover);
   --table-header-color: var(--jh-bright-green);
   --table-row-alt-background: rgba(229, 239, 233, 0.45);
   --table-row-background-hover: rgba(29, 115, 87, 0.06);
   --table-row-alt-background-hover: rgba(29, 115, 87, 0.08);
   --table-selection: rgba(29, 115, 87, 0.12);
+  --table-selection-border-color: var(--interactive-accent);
+  --bases-table-header-background: var(--jh-bg-sidebar);
+  --bases-table-group-background: var(--jh-bg-elevated);
+  --bases-cards-background: var(--jh-bg-elevated);
+  --bases-kanban-column-background: var(--jh-bg-sidebar);
+  --bases-kanban-card-background: var(--jh-bg-primary);
 
   --titlebar-background: var(--jh-bg-sidebar);
   --titlebar-background-focused: var(--jh-bg-sidebar);
+  --titlebar-text-color: var(--jh-fg-faint);
+  --titlebar-text-color-focused: var(--jh-fg-normal);
   --ribbon-background: var(--jh-bg-sidebar);
+  --ribbon-background-collapsed: var(--jh-bg-primary);
   --tab-container-background: var(--jh-bg-sidebar);
   --tab-background-active: var(--jh-bg-primary);
   --tab-text-color: var(--jh-fg-faint);
+  --tab-text-color-active: var(--jh-fg-light);
+  --tab-text-color-focused: var(--jh-fg-muted);
+  --tab-text-color-focused-active: var(--jh-fg-normal);
   --tab-text-color-focused-active-current: var(--jh-fg-bright);
+  --tab-text-color-focused-highlighted: var(--color-accent);
   --tab-outline-color: var(--jh-border-subtle);
+  --tab-divider-color: var(--jh-border-default);
 
   --nav-item-color: var(--jh-fg-muted);
   --nav-item-color-hover: var(--jh-fg-bright);
   --nav-item-color-active: var(--jh-bright-green);
+  --nav-item-color-selected: var(--jh-fg-bright);
   --nav-item-background-hover: rgba(29, 115, 87, 0.07);
   --nav-item-background-active: rgba(29, 115, 87, 0.13);
+  --nav-item-background-selected: rgba(193, 219, 208, 0.85);
+  --nav-heading-color: var(--jh-fg-normal);
+  --nav-heading-color-hover: var(--jh-fg-bright);
+
+  --icon-color: var(--jh-fg-muted);
+  --icon-color-hover: var(--jh-fg-bright);
+  --icon-color-active: var(--color-accent);
+  --icon-color-focused: var(--jh-fg-bright);
 
   --status-bar-background: var(--jh-bg-sidebar);
   --status-bar-border-color: var(--jh-border-subtle);
+  --status-bar-text-color: var(--jh-fg-muted);
 
   --modal-background: var(--jh-bg-primary);
   --modal-sidebar-background: var(--jh-bg-sidebar);
@@ -668,10 +713,21 @@ body {
   --menu-border-color: var(--jh-border-default);
   --prompt-background: #fbfdfc;
   --prompt-border-color: var(--jh-border-hover);
+  --suggestion-background: #fbfdfc;
+  --search-result-background: var(--jh-bg-primary);
   --tooltip-background: #162922;
   --tooltip-color: #f3f8f5;
   --notice-background: #162922;
   --notice-color: #f3f8f5;
+
+  --metadata-label-text-color: var(--jh-fg-muted);
+  --metadata-input-text-color: var(--jh-fg-normal);
+  --metadata-divider-color: var(--jh-border-subtle);
+  --pill-background: rgba(29, 115, 87, 0.08);
+  --pill-background-hover: rgba(29, 115, 87, 0.14);
+  --pill-color: var(--jh-fg-light);
+  --pill-color-hover: var(--jh-fg-bright);
+  --pill-border-color: var(--jh-border-default);
 
   --graph-line: var(--jh-border-hover);
   --graph-node: var(--jh-green);
@@ -679,7 +735,12 @@ body {
   --graph-node-unresolved: var(--jh-fg-faint);
   --graph-node-tag: var(--jh-cyan);
   --graph-node-attachment: var(--jh-yellow);
+  --graph-text: var(--jh-fg-normal);
 
+  --canvas-background: var(--jh-bg-primary);
+  --canvas-dot-pattern: var(--jh-border-default);
+
+  --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: rgba(29, 115, 87, 0.18);
   --scrollbar-active-thumb-bg: rgba(29, 115, 87, 0.36);
 }
@@ -818,6 +879,10 @@ body {
  * 7. Markdown Tables
  * -------------------------------------------------------------------------- */
 .markdown-rendered table {
+  --table-header-border-width: 0;
+  --table-column-first-border-width: 0;
+  --table-column-last-border-width: 0;
+  --table-row-last-border-width: 0;
   border-collapse: separate;
   border-spacing: 0;
   border: 1px solid var(--table-border-color);
@@ -829,13 +894,22 @@ body {
   width: 100%;
 }
 
-.markdown-rendered thead th {
+.markdown-rendered thead tr,
+.markdown-rendered thead tr:hover {
+  background-color: transparent;
+}
+
+.markdown-rendered thead tr > th {
   background-color: var(--table-header-background);
   color: var(--table-header-color);
   border-width: 0 1px 1px 0;
   border-color: var(--table-header-border-color);
   padding: 0.6em 0.85em;
   text-align: start;
+}
+
+.markdown-rendered thead tr > th:nth-child(2n+2) {
+  background-color: var(--table-header-background);
 }
 
 .markdown-rendered thead tr:first-child th:first-child {
@@ -846,7 +920,7 @@ body {
   border-top-right-radius: calc(var(--radius-m) - 1px);
 }
 
-.markdown-rendered thead th:last-child {
+.markdown-rendered thead tr > th:last-child {
   border-inline-end-width: 0;
 }
 
@@ -856,11 +930,11 @@ body {
   padding: 0.55em 0.85em;
 }
 
-.markdown-rendered tbody td:last-child {
+.markdown-rendered tbody tr > td:last-child {
   border-inline-end-width: 0;
 }
 
-.markdown-rendered tbody tr:last-child td {
+.markdown-rendered tbody tr:last-child > td {
   border-bottom-width: 0;
 }
 
@@ -872,12 +946,22 @@ body {
   border-bottom-right-radius: calc(var(--radius-m) - 1px);
 }
 
+.markdown-rendered tbody tr:nth-child(odd) {
+  background-color: transparent;
+}
+
 .markdown-rendered tbody tr:nth-child(even) {
   background-color: var(--table-row-alt-background);
 }
 
-.markdown-rendered tbody tr:hover {
-  background-color: var(--table-row-background-hover);
+@media (hover: hover) {
+  .markdown-rendered tbody tr:nth-child(odd):hover {
+    background-color: var(--table-row-background-hover);
+  }
+
+  .markdown-rendered tbody tr:nth-child(even):hover {
+    background-color: var(--table-row-alt-background-hover);
+  }
 }
 
 /* Live Preview table widget polish */
@@ -889,13 +973,23 @@ body {
 /* ----------------------------------------------------------------------------
  * 8. MathJax / LaTeX & Footnotes
  * -------------------------------------------------------------------------- */
-.math-block {
+.math.math-block,
+.cm-embed-block.math-block {
+  display: block;
   padding: 0.75em 1em;
   margin: 1em 0;
   border-radius: var(--radius-m);
   background-color: color-mix(in srgb, var(--background-primary-alt) 65%, transparent);
   border: 1px solid var(--background-modifier-border);
   overflow-x: auto;
+}
+
+.math.math-block > .MathJax,
+.math.math-block > math,
+.markdown-source-view.mod-cm6 .cm-embed-block.math-block > .MathJax,
+.markdown-source-view.mod-cm6 .cm-embed-block.math-block > math {
+  margin: 0;
+  padding: 0;
 }
 
 .footnotes {
@@ -955,6 +1049,10 @@ body {
   box-shadow: inset 2px 0 0 0 var(--interactive-accent);
 }
 
+.combobox:not(.has-input-focus) .suggestion-item.is-selected {
+  box-shadow: none;
+}
+
 .suggestion-highlight {
   color: var(--color-accent-1);
   font-weight: 600;
@@ -966,7 +1064,6 @@ body {
   font-weight: 600;
 }
 
-.search-result-file-match-replace-button,
 .search-result-file-matched-text {
   background-color: color-mix(in srgb, var(--color-yellow) 28%, transparent);
   color: var(--jh-fg-bright);
@@ -974,8 +1071,12 @@ body {
   padding: 0 2px;
 }
 
+.search-results-info .dropdown option {
+  color: var(--text-normal);
+}
+
 /* Buttons & Interactive Controls */
-button.mod-cta {
+button.mod-cta:not(.mod-destructive) {
   background-color: var(--interactive-accent);
   color: var(--text-on-accent);
   font-weight: 600;
@@ -983,19 +1084,20 @@ button.mod-cta {
   transition: background-color 120ms ease, transform 80ms ease;
 }
 
-button.mod-cta:hover {
+button.mod-cta:not(.mod-destructive):hover {
   background-color: var(--interactive-accent-hover);
   color: var(--text-on-accent);
 }
 
-button.mod-warning {
-  background-color: var(--color-red);
-  color: var(--jh-bg-abyss);
+body:not(.is-mobile) button.mod-warning {
+  background-color: var(--background-modifier-error);
+  color: var(--text-on-accent);
   font-weight: 600;
 }
 
-.theme-light button.mod-warning {
-  color: #f3f8f5;
+body:not(.is-mobile) button.mod-warning:hover {
+  background-color: var(--background-modifier-error-hover);
+  color: var(--text-on-accent);
 }
 
 /* Toggles */
@@ -1017,10 +1119,72 @@ button.mod-warning {
   border-inline-end: 1px solid var(--background-modifier-border);
 }
 
-.vertical-tab-nav-item.is-active {
-  background-color: var(--interactive-accent);
-  color: var(--text-on-accent);
+body:not(.is-phone) .vertical-tab-nav-item.is-active {
+  background-color: var(--nav-item-background-active);
+  color: var(--jh-fg-bright);
+  box-shadow: inset 2px 0 0 0 var(--interactive-accent);
   font-weight: 600;
+}
+
+body:not(.is-phone) .horizontal-tab-nav-item.is-active {
+  background-color: var(--nav-item-background-active);
+  color: var(--jh-fg-bright);
+  box-shadow: inset 0 -2px 0 0 var(--interactive-accent);
+  font-weight: 600;
+}
+
+body:not(.is-phone) .vertical-tab-nav-item.is-active .vertical-tab-nav-item-icon {
+  color: var(--nav-item-color-active);
+}
+
+@media (hover: hover) {
+  body:not(.is-phone) .horizontal-tab-nav-item:not(.is-active):hover,
+  body:not(.is-phone) .vertical-tab-nav-item:not(.is-active):hover {
+    background-color: var(--nav-item-background-hover);
+    color: var(--text-normal);
+  }
+
+  /* Vault switcher hover contrast */
+  .recent-vaults-list-item:hover {
+    background-color: var(--nav-item-background-hover);
+    color: var(--jh-fg-bright);
+  }
+}
+
+/* Active tag count badge contrast */
+.tag-pane-tag.is-active .tag-pane-tag-count {
+  background-color: rgba(10, 23, 19, 0.16);
+  color: var(--text-on-accent);
+}
+
+/* Light mode dark-surface notices & community badges */
+.theme-light .notice .notice-cta,
+.theme-light .notice a {
+  color: #8bcbb1;
+}
+
+.theme-light .notice .notice-cta:hover,
+.theme-light .notice a:hover {
+  color: #a7dfc5;
+}
+
+.theme-light .community-item .flair {
+  --flair-color: var(--jh-bright-green);
+}
+
+/* Dark mode window close button hover & Canvas themed group labels */
+.theme-dark.mod-linux .titlebar-button.mod-close:hover .svg-icon,
+.theme-dark.mod-windows .titlebar-button.mod-close:hover .svg-icon {
+  fill: var(--text-on-accent);
+  stroke: var(--text-on-accent);
+}
+
+.theme-dark .canvas-node-group.is-themed .canvas-group-label:not([contenteditable="true"]).mod-foreground-light {
+  color: var(--jh-fg-bright);
+}
+
+.theme-dark .canvas-node-group.is-themed .canvas-group-label:not([contenteditable="true"]).mod-foreground-dark {
+  color: var(--jh-bg-abyss);
 }
 
 /* Status bar */
@@ -1043,5 +1207,8 @@ button.mod-warning {
 
 .menu-item.selected:not(.is-disabled):not(.is-label) {
   background-color: var(--nav-item-background-active);
+}
+
+.menu-item.selected:not(.is-disabled):not(.is-label):not(.is-warning) {
   color: var(--jh-fg-bright);
 }
